@@ -1,0 +1,303 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D05E0310516459DA8F28176 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7F6C97958241368021A1B8 /* ContentView.swift */; };
+		1D731BB0302F48DF98F70CF5 /* Module1View.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD95E2B38F2435C9C16EB9C /* Module1View.swift */; };
+		306827F1EAB141D6BDEE5261 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 763A1C649E384BF0AA0B7AD7 /* LaunchScreen.storyboard */; };
+		3D295F1D5D724C51A8D268E7 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35EA4821D3A34DEBA312429D /* SharedComponents.swift */; };
+		98064092AB1B4C77972DB91A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09AC70CE9C4846E5B93A2D00 /* Models.swift */; };
+		9D6E93606CF34987920AF574 /* ModuleViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EF9E00DB916420891D30A3E /* ModuleViews.swift */; };
+		DB0C80EFC53B4199BF3E041D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 64243205409F443A8302E2E2 /* Assets.xcassets */; };
+		EBED3ED3334543B5A7AC321E /* VRStereoCalcApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 743084C40C7E46C391C20F6B /* VRStereoCalcApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09AC70CE9C4846E5B93A2D00 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		2EF9E00DB916420891D30A3E /* ModuleViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleViews.swift; sourceTree = "<group>"; };
+		35EA4821D3A34DEBA312429D /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		5C7F6C97958241368021A1B8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		64243205409F443A8302E2E2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		743084C40C7E46C391C20F6B /* VRStereoCalcApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VRStereoCalcApp.swift; sourceTree = "<group>"; };
+		763A1C649E384BF0AA0B7AD7 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A238EAAC2076482AB0460A66 /* VRStereoCalc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VRStereoCalc.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D6289DC2CEF844AB909D3312 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FDD95E2B38F2435C9C16EB9C /* Module1View.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Module1View.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3B708B16A2034740B6B835DD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3B3D73B06D0C4621BF90B431 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FDD95E2B38F2435C9C16EB9C /* Module1View.swift */,
+				2EF9E00DB916420891D30A3E /* ModuleViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3D3D3BA94E5842E99E0C9B53 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				35EA4821D3A34DEBA312429D /* SharedComponents.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AD5BE712AA3B450B857A48ED = {
+			isa = PBXGroup;
+			children = (
+				E8197767D18C4F9684016ED0 /* VRStereoCalc */,
+				D8210B40F84D4468BA12B2F8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C4CA88913828401BAB898553 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				09AC70CE9C4846E5B93A2D00 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D8210B40F84D4468BA12B2F8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A238EAAC2076482AB0460A66 /* VRStereoCalc.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E8197767D18C4F9684016ED0 /* VRStereoCalc */ = {
+			isa = PBXGroup;
+			children = (
+				743084C40C7E46C391C20F6B /* VRStereoCalcApp.swift */,
+				5C7F6C97958241368021A1B8 /* ContentView.swift */,
+				763A1C649E384BF0AA0B7AD7 /* LaunchScreen.storyboard */,
+				3B3D73B06D0C4621BF90B431 /* Views */,
+				C4CA88913828401BAB898553 /* Models */,
+				3D3D3BA94E5842E99E0C9B53 /* Components */,
+				64243205409F443A8302E2E2 /* Assets.xcassets */,
+				D6289DC2CEF844AB909D3312 /* Info.plist */,
+			);
+			path = VRStereoCalc;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		32D506E89E1A4A9D834F7553 /* VRStereoCalc */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 587832E5F23141EFBBEE38F1 /* Build configuration list for PBXNativeTarget "VRStereoCalc" */;
+			buildPhases = (
+				C73E71F62D2E45E79B746411 /* Sources */,
+				3B708B16A2034740B6B835DD /* Frameworks */,
+				45C358C503AB4570BAF45DAE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VRStereoCalc;
+			productName = VRStereoCalc;
+			productReference = A238EAAC2076482AB0460A66 /* VRStereoCalc.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9E8C74F26CDB4DF98A681386 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = C513566B2D4042169FC2B96D /* Build configuration list for PBXProject "VRStereoCalc" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AD5BE712AA3B450B857A48ED;
+			productRefGroup = D8210B40F84D4468BA12B2F8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				32D506E89E1A4A9D834F7553 /* VRStereoCalc */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		45C358C503AB4570BAF45DAE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB0C80EFC53B4199BF3E041D /* Assets.xcassets in Resources */,
+				306827F1EAB141D6BDEE5261 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C73E71F62D2E45E79B746411 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EBED3ED3334543B5A7AC321E /* VRStereoCalcApp.swift in Sources */,
+				1D05E0310516459DA8F28176 /* ContentView.swift in Sources */,
+				98064092AB1B4C77972DB91A /* Models.swift in Sources */,
+				3D295F1D5D724C51A8D268E7 /* SharedComponents.swift in Sources */,
+				1D731BB0302F48DF98F70CF5 /* Module1View.swift in Sources */,
+				9D6E93606CF34987920AF574 /* ModuleViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4B7B4DB03D924010AEC1D247 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9G9HV26SN;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VRStereoCalc/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CineCalc VR";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shumto.cinecalcvr;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B62917A736D94E8AA15DF6A7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B8B956B91E6F42728E42D46A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T9G9HV26SN;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VRStereoCalc/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "CineCalc VR";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.shumto.cinecalcvr;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FAA555F2815F4EE5B06E68B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		587832E5F23141EFBBEE38F1 /* Build configuration list for PBXNativeTarget "VRStereoCalc" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8B956B91E6F42728E42D46A /* Debug */,
+				4B7B4DB03D924010AEC1D247 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C513566B2D4042169FC2B96D /* Build configuration list for PBXProject "VRStereoCalc" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAA555F2815F4EE5B06E68B7 /* Debug */,
+				B62917A736D94E8AA15DF6A7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9E8C74F26CDB4DF98A681386 /* Project object */;
+}
