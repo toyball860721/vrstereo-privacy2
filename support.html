@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VRStereoCalc - Support & User Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f7;
+        }
+        .header {
+            background: linear-gradient(135deg, #0c0c0d 0%, #2c3e50 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: white;
+        }
+        .nav {
+            background: white;
+            padding: 20px;
+            margin: -20px 0 40px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .nav-links a {
+            padding: 10px 20px;
+            background: #f0f0f0;
+            color: #333;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+        .nav-links a:hover {
+            background: #0c0c0d;
+            color: white;
+        }
+        .section {
+            margin: 50px 0;
+        }
+        h2 {
+            color: #0c0c0d;
+            font-size: 2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #0c0c0d;
+        }
+        h3 {
+            color: #2c3e50;
+            font-size: 1.5em;
+            margin: 30px 0 15px 0;
+        }
+        h4 {
+            color: #34495e;
+            font-size: 1.2em;
+            margin: 20px 0 10px 0;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #0c0c0d;
+        }
+        .feature-card h4 {
+            margin-top: 0;
+            color: #0c0c0d;
+        }
+        .effect-mode {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid;
+        }
+        .effect-mode.red { border-left-color: #C05040; }
+        .effect-mode.orange { border-left-color: #C07030; }
+        .effect-mode.green { border-left-color: #4A9068; }
+        .effect-mode.blue { border-left-color: #4A7090; }
+        .faq-item {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .faq-item strong {
+            color: #0c0c0d;
+            font-size: 1.1em;
+        }
+        code {
+            background: #f0f0f0;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Monaco', 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .info {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .footer {
+            background: #0c0c0d;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+        .footer a {
+            color: #4A9068;
+            text-decoration: none;
+        }
+        ul, ol {
+            margin: 15px 0 15px 30px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .container {
+                padding: 20px 15px;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📱 VRStereoCalc</h1>
+        <p>Support & User Guide</p>
+        <p style="font-size: 0.9em; margin-top: 10px;">Professional VR Stereoscopic Production Calculator</p>
+    </div>
+
+    <div class="container">
+        <div class="nav">
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#getting-started">Getting Started</a>
+                <a href="#modules">Module Guides</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+
+        <section id="about" class="section">
+            <h2>📱 About VRStereoCalc</h2>
+            <p>VRStereoCalc is a professional on-set calculator designed for VR stereoscopic filmmakers. It provides 6 essential tools for VR180, 3D-360, and Apple Immersive Video production.</p>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>1. Interaxial Perceived Scale</h4>
+                    <p>Calculate how camera baseline (IA) affects viewer perception</p>
+                </div>
+                <div class="feature-card">
+                    <h4>2. FOV & Focal Plane</h4>
+                    <p>Field of view and focal plane dimension calculator</p>
+                </div>
+                <div class="feature-card">
+                    <h4>3. Stereo Comfort</h4>
+                    <p>Real-time parallax and comfort zone monitoring</p>
+                </div>
+                <div class="feature-card">
+                    <h4>4. VR Camera Database</h4>
+                    <p>Specs for Canon R5C, Blackmagic URSA, Insta360 Titan</p>
+                </div>
+                <div class="feature-card">
+                    <h4>5. Resolution & PPD</h4>
+                    <p>Pixels-per-degree calculator for headset optimization</p>
+                </div>
+                <div class="feature-card">
+                    <h4>6. On-Set Quick Tools</h4>
+                    <p>Camera height, unit conversion, depth-of-field</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="getting-started" class="section">
+            <h2>🚀 Getting Started</h2>
+
+            <h3>First Launch</h3>
+            <ol>
+                <li>Open VRStereoCalc on your iPhone or iPad</li>
+                <li>Select your preferred language (English, Chinese, Japanese)</li>
+                <li>Choose your unit system (Metric or Imperial)</li>
+                <li>Start with Module 1: Interaxial Perceived Scale</li>
+            </ol>
+
+            <h3>Basic Workflow</h3>
+            <h4>For VR Filmmakers:</h4>
+            <ol>
+                <li>Enter your camera's interaxial distance (IA)</li>
+                <li>Set shooting distance to subject</li>
+                <li>View real-time perceived scale calculations</li>
+                <li>Adjust IA to achieve desired cinematic effect</li>
+            </ol>
+
+            <h4>For Technical Directors:</h4>
+            <ol>
+                <li>Use the VR Camera Database to load preset configurations</li>
+                <li>Calculate FOV and focal plane dimensions</li>
+                <li>Monitor stereo comfort zones with the 1/30 rule checker</li>
+                <li>Plan resolution and PPD for target headsets</li>
+            </ol>
+        </section>
+
+        <section id="modules" class="section">
+            <h2>📖 Module Guides</h2>
+
+            <h3>Module 1: Interaxial & Perceived Scale</h3>
+            <p><strong>What it does:</strong> Calculates how your camera's baseline distance affects the viewer's perception of scale in VR.</p>
+
+            <h4>Key Parameters:</h4>
+            <ul>
+                <li><strong>IA (Interaxial Distance):</strong> Distance between camera lenses (2-500mm)</li>
+                <li><strong>DIST (Shooting Distance):</strong> Distance to subject (20-600cm)</li>
+                <li><strong>IPD (Inter-Pupillary Distance):</strong> Standard 65mm</li>
+            </ul>
+
+            <h4>Effect Modes:</h4>
+            <div class="effect-mode red">
+                <strong>🔴 Giant/Oppressive (S ≥ 7)</strong><br>
+                Close-ups, props, immersive fear
+            </div>
+            <div class="effect-mode orange">
+                <strong>🟠 Facial Presence (2.5 ≤ S < 7)</strong><br>
+                Emotional monologues, actor close-ups
+            </div>
+            <div class="effect-mode green">
+                <strong>🟢 Natural Vision (0.7 ≤ S < 2.5)</strong><br>
+                Dialogue, medium shots, natural movement
+            </div>
+            <div class="effect-mode blue">
+                <strong>🔵 Miniature/Diorama (S < 0.7)</strong><br>
+                Wide shots, aerial views, god's-eye perspective
+            </div>
+
+            <div class="info">
+                <strong>Example:</strong><br>
+                • IA = 32mm → Perceived scale = 2.03x → 160cm actor appears 325cm tall<br>
+                • IA = 65mm → Perceived scale = 1.0x → Natural 1:1 vision<br>
+                • IA = 130mm → Perceived scale = 0.5x → Miniature effect
+            </div>
+
+            <h3>Module 2: FOV & Focal Plane</h3>
+            <p><strong>What it does:</strong> Calculates field of view angles and physical dimensions of the focal plane at any distance.</p>
+
+            <h4>Inputs:</h4>
+            <ul>
+                <li>Focal length (mm)</li>
+                <li>Distance to subject (cm)</li>
+                <li>Reference object (male/female/child figure or custom)</li>
+            </ul>
+
+            <h4>Outputs:</h4>
+            <ul>
+                <li>Horizontal FOV angle</li>
+                <li>Vertical FOV angle</li>
+                <li>Focal plane width and height</li>
+                <li>Reference figure coverage</li>
+            </ul>
+
+            <h3>Module 3: Stereo Comfort / Depth Budget</h3>
+            <p><strong>What it does:</strong> Ensures viewer comfort by monitoring parallax and stereo limits.</p>
+
+            <div class="warning">
+                <strong>Safety Rules:</strong><br>
+                • <strong>1/30 Rule:</strong> Maximum parallax should not exceed 1/30 of screen width<br>
+                • <strong>3% Threshold:</strong> Comfortable parallax range for extended viewing<br>
+                • <strong>Negative Parallax:</strong> Objects appear in front of screen (use sparingly)<br>
+                • <strong>Positive Parallax:</strong> Objects appear behind screen (comfortable depth)
+            </div>
+
+            <h3>Module 4: VR Camera Database</h3>
+            <p><strong>Preset Cameras:</strong></p>
+            <ul>
+                <li>Canon R5C + RF 5.2mm Dual Fisheye</li>
+                <li>Blackmagic URSA Cine Immersive</li>
+                <li>Insta360 Titan</li>
+                <li>Z CAM V1 Pro</li>
+                <li>And more...</li>
+            </ul>
+            <p><strong>Custom Cameras:</strong> Add your own camera rigs with full parameter entry.</p>
+
+            <h3>Module 5: Resolution & PPD Planner</h3>
+            <p><strong>What it does:</strong> Calculates pixels-per-degree for quality planning.</p>
+            <p><strong>Target Headsets:</strong> Meta Quest 3, Apple Vision Pro, PICO 4, and more.</p>
+
+            <h3>Module 6: On-Set Quick Tools</h3>
+            <ul>
+                <li>Camera height references (eye level, chest, waist)</li>
+                <li>Metric ↔ Imperial conversion</li>
+                <li>Depth-of-field calculator</li>
+                <li>Quick reference charts</li>
+            </ul>
+        </section>
+
+        <section id="faq" class="section">
+            <h2>❓ Frequently Asked Questions</h2>
+
+            <h3>General</h3>
+            <div class="faq-item">
+                <strong>Q: Is VRStereoCalc free?</strong><br>
+                A: Yes, completely free with no ads and no account required.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: What platforms are supported?</strong><br>
+                A: iPhone and iPad running iOS 15.0 or later.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: Does it work offline?</strong><br>
+                A: Yes, all calculations are performed locally on your device. No internet connection required.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: What languages are supported?</strong><br>
+                A: English, Chinese (Simplified), and Japanese.
+            </div>
+
+            <h3>Technical</h3>
+            <div class="faq-item">
+                <strong>Q: What is Interaxial Distance (IA)?</strong><br>
+                A: The physical distance between the centers of your two camera lenses. This is the most important parameter in stereoscopic VR filming.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: Why does changing IA affect perceived scale?</strong><br>
+                A: When IA differs from human IPD (65mm), the viewer's brain interprets the scene as if they were larger or smaller. Smaller IA = viewer feels smaller = objects appear larger.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: What's the 1/30 rule?</strong><br>
+                A: A safety guideline stating that maximum parallax (stereo disparity) should not exceed 1/30 of the screen width to avoid viewer discomfort.
+            </div>
+
+            <h3>Troubleshooting</h3>
+            <div class="faq-item">
+                <strong>Q: The app crashes on launch</strong><br>
+                A: Try restarting your device. If the issue persists, delete and reinstall the app.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: Calculations seem incorrect</strong><br>
+                A: Verify your input units (mm vs cm). Check that IPD is set to 65mm unless you've intentionally changed it.
+            </div>
+
+            <div class="faq-item">
+                <strong>Q: Can't find my camera in the database</strong><br>
+                A: Use the "Custom Camera" feature to add your rig's specifications manually.
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>📧 Contact & Support</h2>
+
+            <div class="info">
+                <strong>Developer:</strong> Shumto<br>
+                <strong>Application:</strong> VRStereoCalc<br>
+                <strong>Bundle ID:</strong> com.shumto.cinecalcvr
+            </div>
+
+            <h3>Report Issues</h3>
+            <p>If you encounter bugs or have feature requests:</p>
+            <ol>
+                <li>Note your device model and iOS version</li>
+                <li>Describe the issue in detail</li>
+                <li>Include screenshots if possible</li>
+                <li>Contact via GitHub Issues</li>
+            </ol>
+
+            <h3>Privacy</h3>
+            <p>VRStereoCalc does not collect, store, or transmit any user data. All calculations are performed locally on your device.</p>
+            <p><a href="https://toyball860721.github.io/vrstereo-privacy/" style="color: #4A9068;">View Full Privacy Policy →</a></p>
+        </section>
+
+        <section class="section">
+            <h2>🔄 Version History</h2>
+            <div class="faq-item">
+                <strong>Version 1.0 (Current)</strong><br>
+                • Initial release<br>
+                • 6 professional VR stereoscopic production tools<br>
+                • Support for 9+ VR camera profiles<br>
+                • 5 target headset presets<br>
+                • 3 language support (EN/CN/JP)<br>
+                • Dark/Light mode<br>
+                • Metric/Imperial units
+            </div>
+        </section>
+    </div>
+
+    <div class="footer">
+        <p><strong>VRStereoCalc</strong></p>
+        <p>Professional VR Stereoscopic Production Calculator</p>
+        <p style="margin-top: 20px;">© 2026 Shumto. All rights reserved.</p>
+        <p style="margin-top: 10px;">
+            <a href="https://toyball860721.github.io/vrstereo-privacy/">Privacy Policy</a>
+        </p>
+        <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.8;">
+            Last Updated: March 16, 2026 | App Version: 1.0
+        </p>
+    </div>
+</body>
+</html>
